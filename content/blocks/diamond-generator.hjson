@@ -1,0 +1,33 @@
+type: ConsumeGenerator
+name: Diamond generator
+description: Uses stored potential energy of diamonds to create electricity. Does not explode!
+size: 2
+scaledHealth: 60
+consumes: {
+    items: [
+        tomtech-diamond/1
+    ]
+}
+itemCapacity: 60
+itemDuration: 180
+powerProduction: 60
+category: power
+research: {
+  parent: diamond-press
+}
+requirements: [
+  graphite/40
+  titanium/30
+  tomtech-diamond/70
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
+}
+ambientSound: grinding
+ambientSoundVolume: 0.08
+researchCostMultiplier: 2

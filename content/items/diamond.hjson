@@ -1,0 +1,5 @@
+type: item
+name: Diamond
+description: A precious mineral. Obtained by compressing graphite.
+parent: graphite
+alwaysUnlocked: true

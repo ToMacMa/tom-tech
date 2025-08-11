@@ -1,0 +1,8 @@
+name: "tomtech"
+displayName: "Tomtech"
+author: ToMacMa
+description: "Technologicaly focused expansions to serpulo."
+version: "0.1"
+minGameVersion: "150.1"
+dependencies: [ ]
+hidden: false

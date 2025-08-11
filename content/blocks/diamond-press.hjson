@@ -1,0 +1,35 @@
+type: GenericCrafter
+name: Diamond press
+description: Compresses graphite into diamonds.
+size: 2
+scaledHealth: 60
+outputItems: [
+  tomtech-diamond/4
+]
+consumes: {
+    power: 8
+    items: [
+        graphite/12
+    ]
+}
+itemCapacity: 60
+craftTime: 120
+category: crafting
+research: {
+  parent: graphite-press
+}
+requirements: [
+  graphite/40
+  titanium/30
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
+}
+ambientSound: grinding
+ambientSoundVolume: 0.08
+researchCostMultiplier: 1.2
